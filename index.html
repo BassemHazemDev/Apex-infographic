@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>انفوجرافيك المنصة التعليمية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-16">
+            <h1 class="text-4xl md:text-6xl font-black text-[#0033A0] mb-4">منصة تعليمية تتجاوز التوقعات</h1>
+            <h2 class="text-4xl md:text-6xl font-black text-[#0033A0] mb-4">Apex team</h2>
+            <p class="text-lg md:text-2xl text-[#00A9E0] max-w-3xl mx-auto">تجربة تعليمية ذكية ومخصصة لكل طالب في مصر،
+                مصممة بناءً على بيانات حقيقية لتلبية احتياجاتك 🧠✨</p>
+        </header>
+
+        <section id="student-insights" class="mb-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#0033A0] mb-12">نبدأ من حيث يجب: فهم الطالب
+                أولاً</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h3 class="text-2xl font-bold mb-4 text-center">أبرز تحديات الطلاب</h3>
+                    <p class="text-center text-gray-600 mb-6">بتحليل آراء الطلاب، وجدنا أن أكبر التحديات التي تواجههم
+                        يمكن تلخيصها في نقطتين أساسيتين، ومن هنا بدأنا في بناء الحلول.</p>
+                    <div class="chart-container">
+                        <canvas id="challengesChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h3 class="text-2xl font-bold mb-4 text-center">أقوى المحفزات للدراسة</h3>
+                    <p class="text-center text-gray-600 mb-6">سألنا الطلاب عن أكثر ما يشجعهم على استخدام المنصة يومياً،
+                        وكانت الإجابة واضحة: التحدي والممارسة المستمرة.</p>
+                    <div class="chart-container">
+                        <canvas id="motivatorsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="core-features" class="mb-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#0033A0] mb-12">مميزاتنا الأساسية: حلول مبتكرة
+                لكل تحدي</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="bg-[#00A9E0] text-white p-6 rounded-xl shadow-lg text-center flex flex-col items-center flowchart-card">
+                    <span class="text-5xl mb-4">📊</span>
+                    <h3 class="text-2xl font-bold mb-2">تحليل وتقييم شامل</h3>
+                    <p>نظام ذكي يحلل أداءك الأكاديمي والسلوكي لتحديد نقاط القوة والضعف بدقة.</p>
+                </div>
+                <div
+                    class="bg-[#F47B20] text-white p-6 rounded-xl shadow-lg text-center flex flex-col items-center flowchart-card">
+                    <span class="text-5xl mb-4">🤖</span>
+                    <h3 class="text-2xl font-bold mb-2">مساعد ذكي فوري</h3>
+                    <p>مساعد آلي متاح 24/7 للإجابة على أسئلتك، مدرب خصيصًا على محتوى كل مدرس.</p>
+                </div>
+                <div
+                    class="bg-[#FFC20E] text-gray-800 p-6 rounded-xl shadow-lg text-center flex flex-col items-center flowchart-card">
+                    <span class="text-5xl mb-4">🎬</span>
+                    <h3 class="text-2xl font-bold mb-2">محتوى تفاعلي وجذاب</h3>
+                    <p>محاضرات قصيرة ومركزة مع أسئلة مفاجئة لضمان أقصى درجات التركيز والفهم.</p>
+                </div>
+                <div
+                    class="bg-[#0033A0] text-white p-6 rounded-xl shadow-lg text-center flex flex-col items-center flowchart-card">
+                    <span class="text-5xl mb-4">🏆</span>
+                    <h3 class="text-2xl font-bold mb-2">تحفيز وتنظيم ذكي</h3>
+                    <p>نظام نقاط ومكافآت وتحديات يومية مع جدول دراسي ذكي للحفاظ على حماسك.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="learning-loop" class="mb-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#0033A0] mb-12">رحلة الطالب الشخصية: نظام يتكيف
+                معك</h2>
+            <p class="text-center text-lg text-gray-600 max-w-3xl mx-auto mb-12">منصتنا لا تقدم محتوى ثابتًا للجميع، بل
+                تصمم رحلة تعليمية فريدة لكل طالب عبر دورة مستمرة من التحليل والتوجيه الذكي.</p>
+            <div class="flex flex-col lg:flex-row items-center justify-center flex-wrap">
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center m-4 flowchart-card flex-shrink-0">
+                    <h3 class="text-xl font-bold">1. تفاعل الطالب</h3>
+                    <p>مشاهدة المحاضرات وحل الأسئلة</p>
+                </div>
+                <div class="hidden lg:block flowchart-arrow"></div>
+                <div class="lg:hidden text-5xl text-[#FFC20E]">↓</div>
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center m-4 flowchart-card flex-shrink-0">
+                    <h3 class="text-xl font-bold">2. تحليل الأداء</h3>
+                    <p>النظام يحلل نقاط القوة والضعف</p>
+                </div>
+                <div class="hidden lg:block flowchart-arrow"></div>
+                <div class="lg:hidden text-5xl text-[#FFC20E]">↓</div>
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center m-4 flowchart-card flex-shrink-0">
+                    <h3 class="text-xl font-bold">3. خطة مخصصة</h3>
+                    <p>إنشاء اختبارات ومحتوى موجه</p>
+                </div>
+                <div class="hidden lg:block flowchart-arrow"></div>
+                <div class="lg:hidden text-5xl text-[#FFC20E]">↓</div>
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center m-4 flowchart-card flex-shrink-0">
+                    <h3 class="text-xl font-bold">4. تطبيق وتحسن</h3>
+                    <p>الطالب يتبع الخطة ويتحسن مستواه</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="competitive-edge" class="mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#0033A0] mb-12">كيف نتفوق على المنافسين؟</h2>
+            <div class="space-y-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
+                    <div class="bg-red-100 border-r-4 border-red-500 p-6 rounded-lg shadow">
+                        <h4 class="font-bold text-xl mb-2">المنافسون ❌</h4>
+                        <p class="text-lg">مشاكل تقنية وعدم استقرار المنصات.</p>
+                    </div>
+                    <div class="bg-green-100 border-r-4 border-green-500 p-6 rounded-lg shadow">
+                        <h4 class="font-bold text-xl mb-2">منصتنا ✅</h4>
+                        <p class="text-lg">بنية تحتية قوية تضمن تجربة سلسة وموثوقة.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
+                    <div class="bg-red-100 border-r-4 border-red-500 p-6 rounded-lg shadow">
+                        <h4 class="font-bold text-xl mb-2">المنافسون ❌</h4>
+                        <p class="text-lg">خدمة عملاء ودعم فني سيء وبطيء.</p>
+                    </div>
+                    <div class="bg-green-100 border-r-4 border-green-500 p-6 rounded-lg shadow">
+                        <h4 class="font-bold text-xl mb-2">منصتنا ✅</h4>
+                        <p class="text-lg">نظام دعم فوري ومتكامل عبر المساعد الذكي وقنوات واضحة.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
+                    <div class="bg-red-100 border-r-4 border-red-500 p-6 rounded-lg shadow">
+                        <h4 class="font-bold text-xl mb-2">المنافسون ❌</h4>
+                        <p class="text-lg">مخاوف الخصوصية وتسريب البيانات والمحتوى.</p>
+                    </div>
+                    <div class="bg-green-100 border-r-4 border-green-500 p-6 rounded-lg shadow">
+                        <h4 class="font-bold text-xl mb-2">منصتنا ✅</h4>
+                        <p class="text-lg">أمان وخصوصية على أعلى مستوى مع منع تسجيل الشاشة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center mt-20 py-8 border-t-2 border-[#00A9E0]">
+            <p class="text-2xl font-bold text-[#0033A0]">انضم إلى مستقبل التعليم في مصر</p>
+        </footer>
+
+    </main>
+    <script src="index.js"></script>
+</body>
+
+</html>

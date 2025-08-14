@@ -1,0 +1,33 @@
+body {
+  font-family: "Cairo", sans-serif;
+  scroll-behavior: smooth;
+}
+.chart-container {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  height: 350px;
+  max-height: 400px;
+}
+@media (max-width: 768px) {
+  .chart-container {
+    height: 300px;
+  }
+}
+.flowchart-arrow::after {
+  content: "←";
+  font-size: 2.5rem;
+  line-height: 1;
+  color: #ffc20e;
+  margin: 0 1rem;
+}
+.flowchart-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.flowchart-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
